@@ -15,7 +15,7 @@
 
   // 상단 주차 이동 메뉴. 맨 앞은 전체 커리큘럼으로 가는 책장 아이콘. 교안이 없는 주차는 누를 수 없는 글자로 보여 줌
   document.getElementById('weeknav').innerHTML = `<ul><li class="home"><a href="index.html" title="전체 커리큘럼" aria-label="전체 커리큘럼" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 2h2v20H2zM20 2h2v20h-2zM4 10.5h16v2H4zM4 20h16v2H4zM5.5 4h3v6.5h-3zM9.5 2.5h2.5v8H9.5zM14 4.200l2.5-.9 2.300 6.5-2.5.9zM5.5 14.5H8V20H5.5zM10.5 13.800h3V20h-3zM15 15h3.5v5H15z"/></svg></a></li>${items.map(i => i.isOpen
-    ? `<li><a href="${i.key}.html" title="${esc(i.name)}">${esc(i.label)}</a></li>`
+    ? `<li><a href="pages/${i.key}.html" title="${esc(i.name)}">${esc(i.label)}</a></li>`
     : `<li><span title="${esc(i.name)}">${esc(i.label)}<span class="sr"> ${esc(i.name)}, 교안 없음</span></span></li>`).join('')}</ul>`;
 
   // 기기에서 '동작 줄이기'를 켠 경우 움직이지 않는 그림을 사용함
@@ -28,7 +28,7 @@
   weeks.innerHTML = items.map(i => `<li id="${i.key}"${i.exam ? ' class="exam"' : ''}>
     <div class="row">
       <div class="name"><img src="asset/${i.key}.svg?v=4#still" alt=""><div><div class="top"><p class="no">${esc(i.label)}</p>${i.isOpen
-        ? `<a class="arrow" href="${i.key}.html" aria-label="${esc(i.label)} 강의교안 보기">${ARROW}</a>`
+        ? `<a class="arrow" href="pages/${i.key}.html" aria-label="${esc(i.label)} 강의교안 보기">${ARROW}</a>`
         : `<button class="arrow soon" type="button" aria-label="${esc(i.label)} 강의교안 준비중">${ARROW}</button>`}</div><h3>${esc(i.name)}</h3></div></div>
       <div class="info"><p class="sum">${esc(i.summary)}</p>
       <ul>${i.agenda.map(a => `<li>${esc(a)}</li>`).join('')}</ul></div>

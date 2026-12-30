@@ -4,7 +4,7 @@
 // 주차 제목, 요약, 세부 항목을 바꾸면 화면에 바로 반영됨
 
 // 공개할 주차를 넣으면 주차 옆 화살표가 교안 페이지로 연결됨
-// 예: ['ot', 1, 2] → 루트의 ot.html, week-01.html, week-02.html 로 이동함
+// 예: ['ot', 1, 2] → pages 폴더의 ot.html, week-01.html, week-02.html 로 이동함
 window.OPEN_WEEKS = ['ot', 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15];
 
 window.COURSE_DATA = [
