@@ -54,35 +54,30 @@ h1{margin:auto 0 .18em;padding-top:.1em;font-size:calc(var(--vw)*2.75);line-heig
 .notice li.strong{padding:clamp(18px,calc(var(--vw)*1.8),28px);border:0;background:var(--ink);color:#fff;font-size:clamp(21px,calc(var(--vw)*1.55),28px);line-height:1.45;font-weight:700;letter-spacing:-.025em}
 .notice li.strong strong{color:var(--point)}
 
-/* 주차별 커리큘럼: OT~15주차 전체 목록. 줄 안에서는 주차와 주제만 굵게 함 */
-.lesson{flex:1 0 auto;padding-top:clamp(30px,calc(var(--vw)*3.6),56px);background:#fff}
-.lesson h2{padding:0 var(--pad) clamp(18px,calc(var(--vw)*1.8),28px);font-size:clamp(26px,calc(var(--vw)*2.1),36px);line-height:1.2;font-weight:700;letter-spacing:-.04em}
-#weeks{margin:0;padding:0;list-style:none}
-.row{display:grid;grid-template-columns:minmax(0,var(--left)) minmax(0,var(--right));padding:24px var(--out);border-top:1px solid #d3dcd9}
-/* 왼쪽은 아이콘, 오른쪽은 첫 줄에 주차와 화살표, 둘째 줄에 주제 */
-.name{display:flex;align-items:center;align-self:start;gap:clamp(12px,calc(var(--vw)*.95),18px);padding:0 calc(var(--vw)*2) 0 var(--in)}
-.name img{flex:none;width:clamp(56px,calc(var(--vw)*4.6),84px);aspect-ratio:1;object-fit:cover;border:1px solid #d3dcd9;border-radius:12px}
-.no{font-size:clamp(17px,calc(var(--vw)*1.15),21px);font-weight:700;color:var(--deep)}
-.name h3{margin:0;font-size:clamp(17px,calc(var(--vw)*1.24),24px);line-height:1.3;font-weight:700;letter-spacing:-.045em}
-.sum{text-wrap:pretty}
-/* 세부 항목은 글 길이만큼만 두고 나머지는 한 줄 요약에 씀 */
-.info{display:grid;grid-template-columns:minmax(0,1fr) min(20em,42%);gap:clamp(20px,calc(var(--vw)*2.4),48px);padding-right:var(--in);font-size:clamp(15px,calc(var(--vw)*.95),18px)}
-.info ul{align-self:start}
-.row li{position:relative;padding-left:16px}.row li+li{margin-top:4px}
-.row li::before{content:'';position:absolute;left:0;top:.68em;width:6px;height:6px;border-radius:50%;background:var(--deep)}
-/* 주차 옆 강의교안 화살표. .soon은 아직 교안이 없는 주차 */
-.top{display:flex;align-items:center;gap:10px;margin-bottom:4px}
-.arrow{position:relative;flex:none;display:grid;place-items:center;min-width:32px;height:32px;padding:0;border:1px solid var(--deep);border-radius:99px;background:var(--deep);color:#fff;font:400 14px/1 'IBM Plex Sans KR',sans-serif;cursor:pointer}
-.arrow::after{content:'';position:absolute;inset:-7px}
+/* 주차별 커리큘럼: OT~15주차 카드 16장(PC 4열 x 4행). 주차와 주제만 굵게 함 */
+.lesson{flex:1 0 auto;padding:clamp(30px,calc(var(--vw)*3.6),56px) var(--pad) clamp(40px,calc(var(--vw)*4.5),72px);background:#fff}
+.lesson h2{padding-bottom:clamp(18px,calc(var(--vw)*1.8),28px);font-size:clamp(26px,calc(var(--vw)*2.1),36px);line-height:1.2;font-weight:700;letter-spacing:-.04em}
+#weeks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,calc(var(--vw)*1.25),20px);margin:0;padding:0;list-style:none}
+#weeks>li{position:relative;padding:clamp(16px,calc(var(--vw)*1.5),24px);border:1px solid #cbd8d4;border-radius:18px;background:#fff;transition:border-color .2s,box-shadow .2s}
+#weeks>li:hover,#weeks>li:focus-within{border-color:var(--deep);box-shadow:0 6px 22px #24313d1f}
+.top{display:flex;align-items:center;gap:12px}
+.top img{flex:none;width:clamp(52px,calc(var(--vw)*4),64px);aspect-ratio:1;object-fit:cover;border:1px solid #d3dcd9;border-radius:12px}
+.no{flex:1;font-size:clamp(17px,calc(var(--vw)*1.2),20px);font-weight:700;color:var(--deep)}
+#weeks h3{margin:14px 0 6px;font-size:clamp(18px,calc(var(--vw)*1.3),21px);line-height:1.35;font-weight:700;letter-spacing:-.045em}
+.sum{min-height:3.1em;font-size:16px;line-height:1.55;text-wrap:pretty}
+#weeks ul{margin-top:12px;padding-top:12px;border-top:1px solid #d3dcd9;font-size:15px;line-height:1.5;color:#4a5963}
+#weeks ul li{position:relative;padding-left:14px}#weeks ul li+li{margin-top:4px}
+#weeks ul li::before{content:'';position:absolute;left:0;top:.6em;width:5px;height:5px;border-radius:50%;background:var(--deep)}
+/* 강의교안 화살표. 누르는 영역은 카드 전체이고, .soon은 아직 교안이 없는 주차 */
+.arrow{flex:none;display:grid;place-items:center;min-width:32px;height:32px;padding:0;border:1px solid var(--deep);border-radius:99px;background:var(--deep);color:#fff;font:400 14px/1 'IBM Plex Sans KR',sans-serif;cursor:pointer}
+.arrow::after{content:'';position:absolute;inset:0;border-radius:18px}
 .arrow svg{width:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .soon:not(:has(svg)){padding:0 12px}
 .soon{background:#fff;color:var(--deep)}
 .arrow:hover{background:var(--ink);border-color:var(--ink);color:#fff}
-/* 목록 맨 위 항목명 */
-.cols{padding-block:11px;border-top:2px solid var(--ink);background:#f1f5f3}.cols .name{font-size:clamp(15px,calc(var(--vw)*.95),18px)}
 /* 시험 주차(중간고사, 기말고사) */
-.exam{--deep:var(--exam-deep)}
-.exam .row{background:var(--exam)}
+#weeks .exam{--deep:var(--exam-deep);background:var(--exam);border-color:#e3c5c2}
+#weeks .exam ul{border-color:#e3c5c2}
 .exam h3{color:var(--deep)}
 
 footer{display:flex;flex-wrap:wrap;gap:0 18px;padding:12px var(--pad);background:var(--foot);font-size:14px;line-height:23px}footer small{margin-left:auto;font-size:13px}
@@ -92,12 +87,14 @@ footer{display:flex;flex-wrap:wrap;gap:0 18px;padding:12px var(--pad);background
 .totop.on{opacity:1;visibility:visible}.totop:hover{background:var(--ink);color:#fff}
 
 @media(max-width:1000px){
-  .hero,.notice,.row{grid-template-columns:minmax(0,1fr)}
+  .hero,.notice{grid-template-columns:minmax(0,1fr)}
   .hero{height:auto}.intro{padding:20px var(--pad) 22px;font-size:17px}.board img{position:static;height:auto;aspect-ratio:1.91}h1{font-size:clamp(33px,10.4vw,80px)}
-  .notice{gap:20px}.row{gap:12px;padding-block:22px}.cols{display:none}.name{padding-right:var(--pad)}.notice ul,.info{padding-left:var(--pad)}
+  .notice{gap:20px}.notice ul{padding-left:var(--pad)}
+  #weeks{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:560px){
-  .notice ul,.info{grid-template-columns:minmax(0,1fr);gap:14px}
+  .notice ul{grid-template-columns:minmax(0,1fr);gap:14px}
+  #weeks{grid-template-columns:minmax(0,1fr)}.sum{min-height:0}
   .board img{aspect-ratio:1.43}
   .totop{right:16px;bottom:84px}
   footer small{width:100%;margin-left:0;font-size:12px}

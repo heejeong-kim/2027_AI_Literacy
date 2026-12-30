@@ -23,16 +23,15 @@
   board.innerHTML = items.map((i, n) =>
     `<div style="--n:${n}"><img src="asset/${i.key}.svg?v=4${still}" alt=""></div>`).join('');
 
-  // OT~15주차 전체 목록. 썸네일은 그림판의 그림을 움직임 없이(#still) 사용함. 주차 옆 화살표는 공개된 주차면 교안 페이지로 이동하고, 아직 없는 주차는 준비중임을 알려 줌
+  // OT~15주차 카드 16장. 썸네일은 그림판의 그림을 움직임 없이(#still) 사용함. 공개된 주차는 카드 어디를 눌러도 교안으로 이동하고, 아직 없는 주차는 준비중임을 알려 줌
   const ARROW = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
   weeks.innerHTML = items.map(i => `<li id="${i.key}"${i.exam ? ' class="exam"' : ''}>
-    <div class="row">
-      <div class="name"><img src="asset/${i.key}.svg?v=4#still" alt=""><div><div class="top"><p class="no">${esc(i.label)}</p>${i.isOpen
-        ? `<a class="arrow" href="pages/${i.key}.html" aria-label="${esc(i.label)} 강의교안 보기">${ARROW}</a>`
-        : `<button class="arrow soon" type="button" aria-label="${esc(i.label)} 강의교안 준비중">${ARROW}</button>`}</div><h3>${esc(i.name)}</h3></div></div>
-      <div class="info"><p class="sum">${esc(i.summary)}</p>
-      <ul>${i.agenda.map(a => `<li>${esc(a)}</li>`).join('')}</ul></div>
-    </div></li>`).join('');
+    <div class="top"><img src="asset/${i.key}.svg?v=4#still" alt=""><p class="no">${esc(i.label)}</p>${i.isOpen
+      ? `<a class="arrow" href="pages/${i.key}.html" aria-label="${esc(i.label)} 강의교안 보기">${ARROW}</a>`
+      : `<button class="arrow soon" type="button" aria-label="${esc(i.label)} 강의교안 준비중">${ARROW}</button>`}</div>
+    <h3>${esc(i.name)}</h3>
+    <p class="sum">${esc(i.goal)}</p>
+    <ul>${i.agenda.map(a => `<li>${esc(a)}</li>`).join('')}</ul></li>`).join('');
 
   weeks.addEventListener('click', e => {
     // 교안이 없는 주차는 빈 페이지로 보내지 않고 화살표 자리에서 잠시 알려 줌
