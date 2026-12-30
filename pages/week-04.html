@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="2027년 1학기 AI와 디지털 리터러시 4주차 강의교안: AI 활용 사례">
+  <meta name="theme-color" content="#7fb0ab">
+  <title>4주차 AI 활용 사례 | AI와 디지털 리터러시</title>
+  <link rel="icon" href="asset/week-04.svg?v=4" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css?v=20270101-31">
+  <link rel="stylesheet" href="css/week.css?v=20270101-24">
+</head>
+<body class="w-page">
+  <a class="skip" href="#main">본문 바로가기</a>
+  <nav class="w-weeks" id="weeknav" aria-label="주차별 교안"><ul><li class="home"><a href="index.html" title="전체 커리큘럼" aria-label="전체 커리큘럼"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 2h2v20H2zM20 2h2v20h-2zM4 10.5h16v2H4zM4 20h16v2H4zM5.5 4h3v6.5h-3zM9.5 2.5h2.5v8H9.5zM14 4.200l2.5-.9 2.300 6.5-2.5.9zM5.5 14.5H8V20H5.5zM10.5 13.800h3V20h-3zM15 15h3.5v5H15z"/></svg></a></li><li><a href="ot.html" title="강의 안내">OT</a></li><li><a href="week-01.html" title="AI와 디지털 리터러시의 개요">1주차</a></li><li><a href="week-02.html" title="AI의 작동 원리">2주차</a></li><li><a href="week-03.html" title="디지털 리터러시의 핵심">3주차</a></li><li><a href="week-04.html" title="AI 활용 사례" aria-current=page>4주차</a></li><li><a href="week-05.html" title="AI 활용 실습">5주차</a></li><li><a href="week-06.html" title="데이터와 리터러시">6주차</a></li><li><a href="week-07.html" title="사이버 보안과 프라이버시">7주차</a></li><li><a href="week-08.html" title="중간고사">8주차</a></li><li><a href="week-09.html" title="디지털 윤리와 AI">9주차</a></li><li><a href="week-10.html" title="생성형 AI 분석">10주차</a></li><li><a href="week-11.html" title="생성형 AI 콘텐츠 기획">11주차</a></li><li><a href="week-12.html" title="분야별 생성형AI 활용 1 (Text)">12주차</a></li><li><a href="week-13.html" title="분야별 생성형AI 활용 2 (이미지)">13주차</a></li><li><a href="week-14.html" title="분야별 생성형AI 활용 3 (영상)">14주차</a></li><li><a href="week-15.html" title="기말고사">15주차</a></li></ul></nav>
+  <header class="w-hero">
+    <div class="w-side"><a class="w-back" href="index.html#week-04">전체 커리큘럼</a><p class="w-no">4주차</p><h1>AI 활용 사례</h1><p class="w-sum">의료·금융·교육 등 산업별 AI 활용과 얼굴 인식, 챗봇, 감정 분석을 살펴봅니다.</p></div>
+    <img src="asset/week-04.svg?v=4" alt="">
+  </header>
+    <main class="w-main" id="main">
+<section class="w-lead" id="start"><h3 id="c0-1">학습 목표</h3>
+<ol class="w-goals"><li>산업별 AI 활용 사례에서 AI가 맡은 일과 사람이 맡은 일을 구분함</li><li>얼굴 인식·챗봇·감정 분석의 작동 방식과 한계를 설명함</li><li>여섯 가지 기준으로 AI 활용 사례를 분석하고 사람이 개입할 지점을 제안함</li></ol>
+<h3 id="c0-2">생각 열기</h3>
+<ul class="w-asks"><li><p>병원에서 AI가 이상 부위를 표시하면 진단을 AI가 한 것일까?</p><span>의료 AI와 사람의 역할</span></li><li><p>카드 결제가 갑자기 차단되는 것도 AI와 관련이 있을까?</p><span>금융의 이상거래 탐지</span></li><li><p>학생마다 다른 문제를 추천하는 시스템은 무엇을 기준으로 판단할까?</p><span>교육 AI 활용</span></li><li><p>얼굴 인식이 사람을 찾아냈다면 항상 같은 사람이라고 확정할 수 있을까?</p><span>얼굴 인식의 한계</span></li><li><p>챗봇은 모든 고객 문의에 끝까지 답해야 좋은 서비스일까?</p><span>챗봇 설계와 사람 연결</span></li><li><p>리뷰에 “배송 정말 빠르네요”라고 썼는데 AI가 긍정으로 분류했다면 그대로 믿어도 될까?</p><span>감정 분석의 맥락 한계</span></li></ul>
+<aside class="w-callout intro"><p class="w-label">이번 주차</p><p>AI 활용 사례를 이해할 때는 서비스 이름보다 어떤 문제를 해결하기 위해 어떤 데이터를 입력하고, 어떤 결과를 생성하며, 그 결과를 누가 최종적으로 사용하는지 살펴보는 것이 중요함. 이번 주차에서는 실제 산업과 서비스에서 AI가 어떤 역할을 맡고, 그에 따라 사람의 업무가 어떻게 달라지는지에 초점을 둠</p></aside></section>
+<section class="w-ch" id="c1"><h2>1. 산업별 AI 활용 사례</h2>
+<p>하나의 직업 안에는 정보 수집·분류·판단·작성·승인·전달처럼 서로 다른 작업이 섞여 있음. AI는 직업 전체를 한 번에 대체하기보다 이 가운데 데이터로 처리하기 쉬운 일부 작업을 자동화하거나 사람의 판단을 보조하는 형태로 활용되는 경우가 많음</p>
+<ul class="w-ic cards"><li><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="11" width="34" height="32" rx="3" fill="#dce8e1" stroke="#24313d" stroke-width="2.5" /><path d="M24 17v16M16 25h16" fill="none" stroke="#2f7269" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /></svg><div><b>의료</b><span>영상에서 의심 부위 표시</span></div></li><li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 19L24 6l20 13z" fill="#24313d" /><rect x="9" y="22" width="6" height="15" rx="1" fill="#7fb0ab" /><rect x="21" y="22" width="6" height="15" rx="1" fill="#7fb0ab" /><rect x="33" y="22" width="6" height="15" rx="1" fill="#7fb0ab" /><rect x="5" y="39" width="38" height="4" rx="1" fill="#24313d" /></svg><div><b>금융</b><span>평소와 다른 거래 탐지</span></div></li><li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M2 18L24 8l22 10-22 10z" fill="#24313d" /><path d="M12 25v10c6 6 18 6 24 0V25l-12 5z" fill="#7fb0ab" /><path d="M42 20v14" fill="none" stroke="#24313d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></svg><div><b>교육</b><span>수준에 맞는 문제 추천</span></div></li><li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 43V22l11 7v-7l11 7V10h12v33z" fill="#7fb0ab" /><rect x="12" y="33" width="5" height="5" rx="1" fill="#ffffff" /><rect x="21" y="33" width="5" height="5" rx="1" fill="#ffffff" /><rect x="31" y="33" width="5" height="5" rx="1" fill="#ffffff" /></svg><div><b>제조</b><span>불량과 고장 신호 찾기</span></div></li><li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 8h6l6 23h20l6-17H12" fill="none" stroke="#24313d" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M13 16h26l-4 12H17z" fill="#7fb0ab" /><circle cx="18" cy="39" r="3.5" fill="#24313d" /><circle cx="33" cy="39" r="3.5" fill="#24313d" /></svg><div><b>유통</b><span>수요 예측과 상품 추천</span></div></li><li><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="5" width="30" height="39" rx="3" fill="#7fb0ab" /><rect x="15" y="12" width="6" height="6" rx="1" fill="#ffffff" /><rect x="15" y="22" width="6" height="6" rx="1" fill="#ffffff" /><rect x="27" y="12" width="6" height="6" rx="1" fill="#ffffff" /><rect x="27" y="22" width="6" height="6" rx="1" fill="#ffffff" /><rect x="20" y="33" width="8" height="11" rx="1" fill="#24313d" /></svg><div><b>공공행정</b><span>민원 분류와 안내</span></div></li><li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 24l5-11h24l5 11v13H7z" fill="#7fb0ab" /><path d="M14 23l3-7h14l3 7z" fill="#ffffff" /><circle cx="14" cy="38" r="4.5" fill="#24313d" /><circle cx="34" cy="38" r="4.5" fill="#24313d" /></svg><div><b>교통·물류</b><span>경로와 도착 시간 계산</span></div></li><li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 40C6 18 18 7 42 7c0 24-11 36-31 32" fill="#8fbf9f" /><path d="M8 42C14 30 21 22 31 17" fill="none" stroke="#24313d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></svg><div><b>에너지·농업</b><span>사용량과 작황 예측</span></div></li><li><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="9" width="40" height="30" rx="4" fill="#24313d" /><rect x="8" y="12" width="5" height="4" rx="1" fill="#ffffff" /><rect x="8" y="32" width="5" height="4" rx="1" fill="#ffffff" /><rect x="17" y="12" width="5" height="4" rx="1" fill="#ffffff" /><rect x="17" y="32" width="5" height="4" rx="1" fill="#ffffff" /><rect x="26" y="12" width="5" height="4" rx="1" fill="#ffffff" /><rect x="26" y="32" width="5" height="4" rx="1" fill="#ffffff" /><rect x="35" y="12" width="5" height="4" rx="1" fill="#ffffff" /><rect x="35" y="32" width="5" height="4" rx="1" fill="#ffffff" /><rect x="8" y="19" width="32" height="10" rx="1" fill="#7fb0ab" /></svg><div><b>콘텐츠</b><span>추천, 번역, 제작 보조</span></div></li></ul>
+<div class="w-table" tabindex="0"><table data-cols="3"><thead><tr><th scope="col">업무 특성</th><th scope="col">AI 활용 가능성</th><th scope="col">사람의 역할</th></tr></thead><tbody><tr><td data-h="업무 특성">반복적이고 기준이 명확한 업무</td><td data-h="AI 활용 가능성">자동 분류·처리 가능성이 높음</td><td data-h="사람의 역할">기준 설정과 예외 확인</td></tr><tr><td data-h="업무 특성">많은 자료의 빠른 검토가 필요한 업무</td><td data-h="AI 활용 가능성">우선순위·위험 신호 제시</td><td data-h="사람의 역할">중요 자료 검토와 최종 판단</td></tr><tr><td data-h="업무 특성">맥락·책임·협상이 중요한 업무</td><td data-h="AI 활용 가능성">초안·정보 정리 보조</td><td data-h="사람의 역할">상황 해석과 결정</td></tr><tr><td data-h="업무 특성">오류가 사람의 권리나 안전에 큰 영향을 줌</td><td data-h="AI 활용 가능성">보조 도구로 제한적 활용</td><td data-h="사람의 역할">전문가 검토와 책임</td></tr></tbody></table></div>
+<h3 id="c1-1">1.1 의료</h3>
+<p>의료에서는 영상 분석·위험도 예측·진료 기록 정리·상담 지원 등 많은 정보를 빠르게 검토하는 영역에서 AI가 활용됨</p>
+
+<h4>1.1.1 의료영상 분석</h4>
+<div class="w-split"><div><ul><li>엑스레이·CT·MRI 등에서 이상 가능성이 있는 영역 표시</li><li>많은 영상 가운데 우선 검토가 필요한 사례 선별</li><li>과거 사례와 비교해 위험 신호 제시</li></ul>
+<blockquote>예시) AI가 흉부 영상에서 이상 가능성이 높은 영역을 표시하면 의료진은 환자의 증상·검사 결과·병력과 함께 확인해 추가 검사나 진단 여부를 결정함</blockquote></div><figure class="w-fig w-art"><svg viewBox="0 0 440 198" role="img" aria-label="AI가 흉부 영상에서 의심 부위를 표시하고 의사가 증상과 함께 확인해 진단함"><rect x="14" y="8" width="150" height="150" rx="12" fill="#24313d" /><path d="M80 30v104" fill="none" stroke="#a9cbc5" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M70 40Q34 50 34 118q0 14 34 8zM92 40q36 10 36 78 0 14-34 8z" fill="#5d7480" /><circle cx="110" cy="92" r="17" fill="none" stroke="#f0c9c6" stroke-width="4" /><text x="89" y="186" font-size="15" font-weight="700" fill="#24313d" text-anchor="middle">AI가 의심 부위 표시</text><g class="ar" style="--dx:4.0px;--dy:0.0px"><path d="M174 84L206 84" fill="none" stroke="#2f7269" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M199.0 80.2L206 84L199.0 87.8" fill="none" stroke="#2f7269" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g><g class="ob" transform="translate(218 30) scale(2.0)"><circle cx="24" cy="15" r="9" fill="#24313d" /><path d="M7 43c0-11 7-17 17-17s17 6 17 17z" fill="#7fb0ab" /></g><rect x="320" y="24" width="112" height="34" rx="10" fill="#dce8e1" /><text x="376" y="46" font-size="14" font-weight="600" fill="#24313d" text-anchor="middle">증상</text><rect x="320" y="66" width="112" height="34" rx="10" fill="#dce8e1" /><text x="376" y="88" font-size="14" font-weight="600" fill="#24313d" text-anchor="middle">검사 결과</text><rect x="320" y="108" width="112" height="34" rx="10" fill="#dce8e1" /><text x="376" y="130" font-size="14" font-weight="600" fill="#24313d" text-anchor="middle">과거 병력</text><text x="324" y="186" font-size="15" font-weight="700" fill="#24313d" text-anchor="middle">의사가 함께 보고 판단</text></svg><figcaption>표시는 AI, 진단은 의사가 맡음</figcaption></figure></div>
+<p>AI가 의심 부위를 잘 찾더라도 <strong>표시 결과와 의학적 진단은 같은 단계가 아님</strong>. 오류 비용이 큰 영역일수록 전문적인 사람의 검토가 핵심</p>
+
+<h4>1.1.2 의료 기록과 상담 지원</h4>
+<ul><li>긴 진료 기록 요약</li><li>반복적인 안내 문구 작성</li><li>문서에서 필요한 항목 추출</li><li>상담 내용을 분류해 담당 부서 연결</li></ul>
+<p>민감한 건강정보를 다루기 때문에 기술 성능뿐 아니라 접근 권한과 개인정보 보호 기준도 함께 필요하며 구체적인 보호 원칙은 7주차에서 다룸</p>
+<aside class="w-callout case"><p class="w-label">실사례</p><p class="w-btitle">흉부 엑스레이 예비 소견을 쓰는 생성형 AI</p><p>2026년 4월 숨빗AI의 AIRead-CXR이 국내 첫 생성형 AI 의료기기로 허가됨. 흉부 엑스레이를 보고 예비 소견 문장을 작성하며, 의사는 이를 확인하고 고쳐 최종 판독을 내림, 출처: <a href="https://www.medicaltimes.com/Mobile/News/NewsView.html?ID=1168066" target="_blank" rel="noopener">메디칼타임즈(2026)</a></p>
+<p>AI 의료기기의 허가·인증·신고는 2023년 62건, 2024년 108건, 2025년 157건으로 늘어남, 출처: <a href="https://www.medigatenews.com/news/521818011" target="_blank" rel="noopener">메디게이트뉴스(2026)</a></p>
+<blockquote>AI는 소견의 초안을 쓰고, 의사는 환자의 증상과 병력을 함께 보고 판독을 확정함</blockquote></aside>
+<h3 id="c1-2">1.2 금융</h3>
+<p>금융에서는 많은 거래와 고객 데이터를 빠르게 비교해 평소와 다른 패턴을 찾거나 위험을 추정하는 데 AI가 활용됨</p>
+<div class="w-two"><div><h4>1.2.1 이상거래 탐지</h4>
+<ul><li>거래 금액</li><li>시간과 장소</li><li>사용 기기</li><li>평소 소비 패턴</li><li>짧은 시간의 반복 거래</li></ul>
+<blockquote>예시) 평소 국내에서 소액 결제만 하던 계정에서 해외 고액 결제가 연속으로 발생하면 시스템이 위험 신호를 높여 추가 인증을 요청할 수 있음</blockquote>
+<p>정상 거래를 위험 거래로 잘못 판단하면 고객 불편이 커지고, 실제 위험 거래를 놓치면 금전 피해가 발생할 수 있으므로 <strong>어떤 오류를 줄여야 하는지 업무 목적에 따라 다르게 판단</strong>해야 함</p></div><div><h4>1.2.2 고객 서비스와 문서 처리</h4>
+<ul><li>문의 유형 분류</li><li>자주 묻는 질문 자동 응답</li><li>대출·보험 서류의 항목 추출</li><li>상담 기록 요약</li></ul>
+<p>고객의 권리나 계약 조건에 직접 영향을 주는 결과는 자동 응답만으로 끝내기보다 담당자가 원문과 기준을 확인할 수 있는 구조가 필요</p></div></div>
+<aside class="w-callout case"><p class="w-label">실사례</p><p class="w-btitle">보이스피싱 의심 정보를 함께 보는 금융권</p><p>금융권이 의심 계좌와 거래 정보를 공유하고 AI로 분석하는 플랫폼 ASAP은 운영 9개월 동안 663억 6천만 원의 피해를 막은 것으로 집계됨, 출처: <a href="https://www.imaeil.com/page/view/2026092412183769378" target="_blank" rel="noopener">매일신문(2026)</a></p>
+<p>다음 단계의 실험도 예고됨. 금융위원회는 2027년 1분기부터 AI 에이전트가 금융거래를 돕는 서비스를 실증하겠다고 밝힘, 출처: <a href="https://www.ajunews.com/view/20261230095046153" target="_blank" rel="noopener">아주경제(2026)</a></p>
+<blockquote>AI는 의심거래를 찾아내고, 금융기관 담당자는 지급 정지와 고객 확인 같은 조치를 결정함</blockquote></aside>
+<h3 id="c1-3">1.3 교육</h3>
+<p>교육에서는 학습 기록을 바탕으로 콘텐츠를 추천하거나 설명과 피드백의 초안을 만드는 방식으로 AI가 활용됨</p>
+<ul><li>학생의 학습 수준에 맞는 문제 추천</li><li>반복해서 틀리는 개념 표시</li><li>학습 자료 요약·설명</li><li>교사의 피드백 초안 작성</li><li>학습 상담을 위한 질문 정리</li></ul>
+<blockquote>예시) 같은 단원의 문제를 풀어도 학생마다 정답률과 풀이 기록이 다르면 시스템은 연습이 더 필요한 유형을 우선적으로 추천할 수 있음</blockquote>
+<p>학습 기록만으로 학생의 동기·환경·목표 전체를 설명하기는 어렵기 때문에 AI 추천은 학습 지원 자료로 활용하고 중요한 평가는 교사와 학습자가 함께 해석하는 것이 적절</p>
+<aside class="w-callout case"><p class="w-label">실사례</p><p class="w-btitle">AI 디지털교과서가 남긴 교훈</p><p>2025년 1학기 학교 현장에 들어온 AI 디지털교과서는 같은 해 법 개정으로 ‘교과서’가 아닌 ‘교육자료’가 되어 학교가 선택해 쓰게 됨. 활용 학교는 2025년 1학기 4,095곳(34.2%)에서 2학기 1,481곳(12.5%), 2026년 1학기 622곳(5.2%)으로 줄어듦, 출처: <a href="https://www.khan.co.kr/article/202508041631001" target="_blank" rel="noopener">경향신문(2025)</a>, <a href="https://www.khan.co.kr/article/202609212059025/" target="_blank" rel="noopener">경향신문(2026)</a></p>
+<p><strong>기술 성능만으로 도입이 결정되지 않고 제도, 현장 수용성, 교사의 판단이 함께 작용한다는 점</strong>을 보여 주는 사례</p>
+<blockquote>AI는 맞춤형 학습 정보를 제공하고, 교사는 학생에게 필요한 교육 판단을 수행함</blockquote></aside>
+<h3 id="c1-4">1.4 제조</h3>
+<p>제조 현장에서는 제품의 품질을 검사하고 설비의 이상 징후를 예측하는 데 AI가 활용됨</p>
+<ul><li>제품 사진을 이용한 불량 후보 검출</li><li>센서 데이터로 장비 이상 징후 탐지</li></ul>
+<blockquote>예시) 공장 카메라가 제품 표면의 결함 후보를 표시하면 작업자가 실제 불량인지 확인하고, 반복되는 오류가 나타나면 조명·카메라 위치·제품 변화 등 운영 환경도 함께 점검함</blockquote>
+<aside class="w-callout case"><p class="w-label">실사례</p><p class="w-btitle">제조 AI 과제의 중간 성적표</p><p>제조 AI 과제 75개를 2026년 11월 기준으로 살펴본 결과 생산성은 평균 36.7% 높아지고 불량률은 35.7%, 비용은 42.3% 줄어든 것으로 발표됨, 출처: <a href="https://www.thepowernews.co.kr/view.php?ud=202612141328021878de3f0aa1be_7" target="_blank" rel="noopener">파워뉴스(2026)</a></p>
+<blockquote>읽는 법: 살펴본 과제의 평균이므로 모든 공장이 같은 효과를 얻는다는 뜻은 아님</blockquote></aside>
+<h3 id="c1-5">1.5 유통</h3>
+<p>유통에서는 판매 기록과 고객·상품 데이터를 활용해 수요를 예측하고 재고·물류·고객경험을 개선하는 데 AI가 활용됨</p>
+<ul><li>판매 기록을 이용한 수요 예측</li><li>상품별 재고와 배송량 조정</li><li>고객별 상품 추천</li><li>매장 및 물류 운영 최적화</li></ul>
+<blockquote>예시) 지난해 판매 기록을 바탕으로 발주량을 추천하더라도, 신제품 출시나 갑작스러운 유행처럼 과거 데이터에 없는 변화는 담당자가 판단해 조정함</blockquote>
+<p>수요 예측은 과거 데이터의 패턴에 기반하므로 <strong>전에 없던 상황에서는 예측이 크게 빗나갈 수 있음</strong>. 또한 고객별 추천이 지나치게 좁아지면 선택의 폭이 줄어들 수 있어 추천 범위와 다양성을 함께 점검해야 함</p>
+<aside class="w-callout case"><p class="w-label">실사례</p><p class="w-btitle">쇼핑을 대신하는 AI, 받아들일까 막을까</p><p>2026년 12월 기준 국내 쇼핑몰의 대응이 갈림. 쿠팡, 네이버, 무신사는 외부 AI 에이전트의 접근을 제한하고, G마켓은 승인받은 에이전트만 허용하며, SSG는 허용함, 출처: <a href="https://biz.heraldcorp.com/article/10961155" target="_blank" rel="noopener">헤럴드경제(2026)</a></p>
+<blockquote>AI가 대신 결제까지 하는 시대에는 누구의 지시로, 어떤 한도 안에서, 잘못 산 물건은 누가 책임지는지를 먼저 정해야 함</blockquote></aside>
+<h3 id="c1-6">1.6 공공행정</h3>
+<p>공공행정에서는 민원·복지·행정문서를 분류하고, 많은 자료에서 위험 신호나 지원이 필요한 대상을 찾는 데 AI가 활용됨</p>
+<ul><li>민원 유형 자동 분류와 담당 부서 연결</li><li>복지·안전 관련 데이터의 이상 징후 탐색</li><li>행정문서 요약과 필요한 항목 추출</li></ul>
+<blockquote>예시) 민원 내용을 AI가 주제별로 분류하면 담당 부서는 우선순위를 정하고, 최종 답변과 행정 처리는 공무원이 법령과 개별 사정을 확인해 수행함</blockquote>
+<p>행정 결과는 국민의 권리·의무에 직접 영향을 주므로 <strong>분류 오류로 담당 부서가 잘못 지정되거나 지원 대상이 누락되지 않도록</strong> 처리 근거를 남기고 이의 제기 절차를 함께 갖춰야 함</p>
+<aside class="w-callout case"><p class="w-label">실사례</p><p class="w-btitle">AI 국민비서</p><p>2026년 3월 9일부터 네이버와 카카오톡에서 대화로 전자증명서 약 100종을 신청하고 공공 체육시설 1,200여 곳을 예약할 수 있게 됨, 출처: <a href="https://biz.heraldcorp.com/article/10690143" target="_blank" rel="noopener">헤럴드경제(2026)</a></p>
+<blockquote>AI는 필요한 서류와 절차를 찾아 연결하고, 자격 심사처럼 권리에 영향을 주는 결정은 담당 공무원이 기준에 따라 처리함</blockquote></aside>
+<h3 id="c1-7">1.7 교통·물류</h3>
+<p>교통·물류에서는 이동·운송·배송 데이터를 분석해 수요와 위험을 예측하고 경로를 조정하는 데 AI가 활용됨</p>
+<ul><li>교통량과 사고 위험 예측</li><li>배송 경로와 배차 최적화</li><li>물류센터의 상품 분류와 수요 예측</li></ul>
+<blockquote>예시) 배송 주문과 도로 상황을 함께 분석해 배송 순서를 추천하더라도, 기상 악화나 현장 통제처럼 데이터에 충분히 반영되지 않는 상황은 담당자가 조정해야 함</blockquote>
+<p>경로·배차 최적화는 이동 시간과 비용을 기준으로 계산되므로 <strong>작업자의 안전이나 근무 강도까지 함께 고려되는지 확인</strong>해야 하며, 현장 상황을 반영해 수정할 수 있는 권한이 담당자에게 있어야 함</p>
+<aside class="w-callout case"><p class="w-label">실사례</p><p class="w-btitle">운전석이 빈 무인택시, 조수석에는 사람</p><p>2026년 12월 15일 서울 상암에서 레벨 4 자율주행 택시가 운행을 시작함. 운전석은 비어 있지만 조수석에 시험운전자가 타서 위급한 상황에 대비함, 출처: <a href="https://www.ajunews.com/view/20261215143527261" target="_blank" rel="noopener">아주경제(2026)</a></p>
+<blockquote>자동화 수준이 높아도 예외 상황에 누가 개입하는지를 함께 설계함</blockquote></aside>
+<h3 id="c1-8">1.8 에너지·농업</h3>
+<p>에너지·농업에서는 센서와 환경 데이터를 바탕으로 수요·생산량·생육 상태를 예측하는 데 AI가 활용됨</p>
+<ul><li>전력 수요와 발전량 예측</li><li>태양광·풍력 설비의 이상 징후 탐지</li><li>토양·기상·작물 영상 분석을 통한 생육 관리</li></ul>
+<blockquote>예시) 농장 센서와 기상 데이터를 이용해 물 공급 시점을 추천할 수 있지만, 실제 관수량은 작물 상태와 현장 환경을 확인한 뒤 농업 담당자가 결정함</blockquote>
+<p>센서 고장이나 통신 오류가 있으면 예측의 근거가 되는 입력 자체가 잘못될 수 있고, 전력·설비 분야는 <strong>오류가 안전사고로 이어질 수 있어</strong> 자동 조치보다 경보 후 사람이 확인하는 방식이 적절</p>
+<aside class="w-callout case"><p class="w-label">실사례</p><p class="w-btitle">농가로 들어간 스마트농업</p><p>스마트농업 솔루션 지원을 받은 농가가 5년간 5,729곳으로 늘어났고 2027년 예산은 79억 2천만 원으로 편성됨, 출처: <a href="https://www.etoday.co.kr/news/view/2657713" target="_blank" rel="noopener">이투데이(2026)</a></p>
+<blockquote>AI는 생육과 환경 데이터를 분석해 권고하고, 농업인은 작물 상태를 보고 실행 여부를 결정함</blockquote></aside>
+<h3 id="c1-9">1.9 정보통신·문화·콘텐츠</h3>
+<p>정보통신·문화·콘텐츠 분야에서는 대량의 이용자 데이터와 콘텐츠를 분석하거나 새로운 콘텐츠의 초안을 만드는 데 AI가 활용됨</p>
+<ul><li>검색·추천·번역·음성 인식</li><li>영상·음악·이미지의 분류와 추천</li><li>콘텐츠 초안 생성과 이용자 반응 분석</li></ul>
+<blockquote>예시) 영상 플랫폼이 시청 기록을 바탕으로 콘텐츠를 추천할 수 있지만, 추천 결과가 이용자의 선택을 대신하는 것은 아니며 데이터 편향과 과도한 맞춤화 여부를 함께 점검해야 함</blockquote>
+<p>생성 결과에는 <strong>사실과 다른 내용이나 타인의 저작물이 섞일 수 있으므로</strong> 초안으로만 활용하고 사실 확인·권리 확인을 거쳐야 하며, 추천이 특정 관점에 치우치지 않는지도 함께 살펴야 함</p>
+<aside class="w-callout case"><p class="w-label">실사례</p><p class="w-btitle">드라마의 액션 장면을 만든 AI</p><p>SBS 드라마 ‘김부장’의 약 3분 분량 액션 장면을 AI로 제작하는 등 방송과 영화 현장에서 AI 사용이 늘어남. 한편 영화 잡지 씨네21의 설문(101명)에서는 98%가 AI를 썼다면 알려 주기를 원한다고 답함, 출처: <a href="https://newneek.co/@gosum_beat/article/49584" target="_blank" rel="noopener">뉴닉(2026)</a></p>
+<blockquote>응답자가 101명인 소규모 설문이므로 전체 관객의 의견으로 넓혀 말하지 않음</blockquote></aside>
+</section>
+<section class="w-ch" id="c2"><h2>2. 얼굴 인식·챗봇·감정 분석 활용 사례</h2>
+<p>얼굴 인식·챗봇·감정 분석은 스마트폰 잠금 해제, 고객 상담, 상품 리뷰와 같은 일상 서비스에서 이미 널리 활용되는 AI 기술. 이러한 기술은 편리함을 높이지만, 사람을 잘못 식별하거나 잘못된 안내를 제공하거나 텍스트의 의미를 오해할 가능성도 존재</p>
+<p>이 단원에서는 AI가 어떤 정보를 바탕으로 어떤 결과를 만들고, 그 결과가 사람에게 어떤 영향을 주는지 이해함. 이를 통해 AI 결과의 신뢰성을 확인하고, 사람이 개입해야 하는 상황을 판단하는 역량 형성</p>
+<h3 id="c2-1">2.1 얼굴 인식 활용</h3>
+<p>얼굴 인식은 이미지나 영상에서 얼굴을 찾고, 얼굴의 특징을 수치로 표현한 뒤 등록된 정보와 비교해 동일인 가능성을 판단하는 활용</p>
+
+<h4>2.1.1 얼굴 검출과 얼굴 인식의 차이</h4>
+<div class="w-split"><div><ul><li><strong>얼굴 검출</strong>: 화면 안에 얼굴이 어디에 있는지 찾음</li><li><strong>얼굴 인식</strong>: 찾은 얼굴이 등록된 사람과 같은지 비교</li></ul>
+<p>스마트폰 카메라가 얼굴 위치에 초점을 맞추는 기능은 얼굴을 ‘찾는’ 것에 가깝고, 출입 시스템에서 등록된 사용자와 비교하는 기능은 얼굴을 ‘인식하는’ 활용과 연결됨</p></div><figure class="w-fig w-art"><svg viewBox="0 0 440 216" role="img" aria-label="얼굴 검출은 위치를 찾고 얼굴 인식은 등록된 얼굴과 비교함"><rect x="4" y="8" width="200" height="146" rx="12" fill="#f1f5f3" /><g class="ob" transform="translate(62 64) scale(0.9)"><path d="M-30 52Q-30 28 0 28T30 52z" fill="#7fb0ab" /><circle cx="0" cy="0" r="20" fill="#f3e3d8" /><path d="M-21 2Q-24-24 0-24T21 2Q14-10 0-10T-21 2Z" fill="#24313d" /><circle cx="-7" cy="1" r="2" fill="#24313d" /><circle cx="7" cy="1" r="2" fill="#24313d" /><path d="M-6 8q6 6 12 0" fill="none" stroke="#24313d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g><g class="ob" transform="translate(146 64) scale(0.9)"><path d="M-30 52Q-30 28 0 28T30 52z" fill="#c9bcd6" /><circle cx="0" cy="0" r="20" fill="#f3e3d8" /><path d="M-21 2Q-24-24 0-24T21 2Q14-10 0-10T-21 2Z" fill="#7a5c4a" /><circle cx="-7" cy="1" r="2" fill="#24313d" /><circle cx="7" cy="1" r="2" fill="#24313d" /><path d="M-6 8q6 6 12 0" fill="none" stroke="#24313d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g><rect x="36" y="36" width="52" height="54" rx="4" fill="none" stroke="#2f7269" stroke-width="3" /><rect x="120" y="36" width="52" height="54" rx="4" fill="none" stroke="#2f7269" stroke-width="3" /><text x="104" y="182" font-size="16" font-weight="700" fill="#24313d" text-anchor="middle">얼굴 검출</text><text x="104" y="204" font-size="14" font-weight="500" fill="#24313d" text-anchor="middle">어디에 있는가</text><rect x="232" y="8" width="204" height="146" rx="12" fill="#f1f5f3" /><g class="ob" transform="translate(278 64) scale(0.9)"><path d="M-30 52Q-30 28 0 28T30 52z" fill="#7fb0ab" /><circle cx="0" cy="0" r="20" fill="#f3e3d8" /><path d="M-21 2Q-24-24 0-24T21 2Q14-10 0-10T-21 2Z" fill="#24313d" /><circle cx="-7" cy="1" r="2" fill="#24313d" /><circle cx="7" cy="1" r="2" fill="#24313d" /><path d="M-6 8q6 6 12 0" fill="none" stroke="#24313d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g><g class="ob" transform="translate(392 64) scale(0.9)"><path d="M-30 52Q-30 28 0 28T30 52z" fill="#7fb0ab" /><circle cx="0" cy="0" r="20" fill="#f3e3d8" /><path d="M-21 2Q-24-24 0-24T21 2Q14-10 0-10T-21 2Z" fill="#24313d" /><circle cx="-7" cy="1" r="2" fill="#24313d" /><circle cx="7" cy="1" r="2" fill="#24313d" /><path d="M-6 8q6 6 12 0" fill="none" stroke="#24313d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g><text x="335" y="50" font-size="14" font-weight="600" fill="#24313d" text-anchor="middle">비교</text><g class="ar" style="--dx:4.0px;--dy:0.0px"><path d="M306 64L364 64" fill="none" stroke="#2f7269" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M357.0 60.2L364 64L357.0 67.8" fill="none" stroke="#2f7269" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g><text x="335" y="92" font-size="18" font-weight="700" fill="#2f7269" text-anchor="middle">91%</text><text x="278" y="136" font-size="13" font-weight="600" fill="#24313d" text-anchor="middle">지금 얼굴</text><text x="392" y="136" font-size="13" font-weight="600" fill="#24313d" text-anchor="middle">등록 사진</text><text x="334" y="182" font-size="16" font-weight="700" fill="#24313d" text-anchor="middle">얼굴 인식</text><text x="334" y="204" font-size="14" font-weight="500" fill="#24313d" text-anchor="middle">같은 사람인가</text></svg><figcaption>찾는 것과 누구인지 비교하는 것은 다른 단계임</figcaption></figure></div>
+<div class="w-two"><div><h4>2.1.2 실제 환경에서 달라지는 조건</h4>
+<ul><li>조명</li><li>촬영 각도</li><li>표정</li><li>안경·마스크</li><li>카메라 화질</li><li>등록 사진의 시점</li></ul>
+<p>같은 사람도 입력 조건이 달라지면 비교 결과가 달라질 수 있고, 다른 사람을 같은 사람으로 잘못 판단하거나 실제 사용자를 찾지 못할 가능성도 있음</p></div><div><h4>2.1.3 사람의 역할</h4>
+<ul><li>낮은 신뢰도의 결과 재확인</li><li>중요한 출입·신원 확인에서 다른 인증 수단 병행</li><li>잘못된 결과를 수정할 절차 제공</li><li>얼굴정보를 왜 수집하는지 목적 확인</li></ul>
+<p>얼굴 인식은 편리한 인증 수단이 될 수 있지만 신원과 권리에 직접 연결되는 만큼 단순한 편의 기능보다 더 엄격한 운영 기준이 필요</p></div></div>
+<aside class="w-callout key"><p class="w-label">핵심</p><p><strong>활용 사례: 스마트폰 얼굴 잠금 해제</strong></p>
+<p>스마트폰은 카메라로 사용자의 얼굴 특징을 확인하고, 등록된 사용자와 일치할 가능성이 높을 때 잠금을 해제하는 방식으로 활용. 조명·각도·마스크·카메라 성능에 따라 인식 결과가 달라질 수 있으므로, 중요한 본인 확인에는 비밀번호·지문 등 다른 인증 수단을 함께 사용하는 방식 필요. 얼굴정보는 바꿀 수 없는 생체정보(Biometric Information)이므로 수집 목적·보관 기간·삭제 절차를 함께 정해야 함, 출처: <a href="https://www.data.go.kr/data/15142329/fileData.do" target="_blank" rel="noopener">개인정보보호위원회, 「생체정보 보호 안내서」(2024)</a></p>
+<blockquote>얼굴 인식은 동일인 가능성을 판단하는 보조 수단이며, 결과만으로 신원을 확정하기 어려운 상황 존재</blockquote></aside>
+<aside class="w-callout case"><p class="w-label">실사례</p><p class="w-btitle">휴대폰 개통과 안면인증</p><p>휴대폰을 개통할 때 얼굴로 본인을 확인하는 제도를 두고 개인정보보호위원회는 2026년 5월 27일 얼굴 정보를 원하지 않는 사람을 위한 대체 수단과 법적 근거를 보완하라고 권고함, 출처: <a href="https://www.fnnews.com/ampNews/202605280950562298" target="_blank" rel="noopener">파이낸셜뉴스(2026)</a></p>
+<blockquote>명의 도용을 막는다는 목적이 옳더라도 거부할 권리와 다른 방법을 함께 마련해야 함</blockquote></aside>
+<h3 id="c2-2">2.2 챗봇 활용</h3>
+<p>챗봇은 사용자의 질문이나 요청을 받아 적절한 답변을 제공하거나 필요한 업무 절차로 연결하는 대화형 서비스</p>
+
+<h4>2.2.1 챗봇이 잘하는 업무</h4>
+<ul><li>운영시간·배송·신청 방법 같은 반복 문의</li><li>주문·예약 상태 확인</li><li>문의 내용 분류</li><li>필요한 서식이나 안내 페이지 연결</li><li>상담원에게 전달할 내용 요약</li></ul>
+
+<h4>2.2.2 모든 질문에 답하는 것이 좋은 챗봇은 아님</h4>
+<div class="w-split"><div><p>좋은 챗봇은 답할 수 있는 범위와 답하기 어려운 상황을 구분하고 필요할 때 사람에게 연결할 수 있어야 함</p>
+<ul><li>규정 밖의 예외 요청</li><li>금전·법률·의료처럼 오류 비용이 큰 문의</li><li>사용자가 반복해서 해결하지 못한 상황</li><li>개인정보나 민감한 내용이 포함된 요청</li><li>사용자가 상담원 연결을 직접 요청한 경우</li></ul></div><figure class="w-fig w-art"><svg viewBox="0 0 440 224" role="img" aria-label="챗봇이 반복 문의는 직접 답하고 예외 문의는 상담원에게 대화 요약과 함께 넘김"><g class="ob" transform="translate(6 78) scale(1.2083333333333333)"><circle cx="24" cy="15" r="9" fill="#24313d" /><path d="M7 43c0-11 7-17 17-17s17 6 17 17z" fill="#7fb0ab" /></g><text x="35" y="158" font-size="14" font-weight="700" fill="#24313d" text-anchor="middle">이용자</text><g class="ar" style="--dx:4.0px;--dy:0.0px"><path d="M70 106L100 106" fill="none" stroke="#2f7269" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M93.0 102.2L100 106L93.0 109.8" fill="none" stroke="#2f7269" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g><g class="ob" transform="translate(108 72) scale(1.375)"><rect x="9" y="14" width="30" height="24" rx="7" fill="#7fb0ab" /><rect x="14" y="20" width="20" height="9" rx="4" fill="#24313d" /><circle cx="19" cy="24.5" r="2.2" fill="#ffffff" /><circle cx="29" cy="24.5" r="2.2" fill="#ffffff" /><path d="M24 14V7" fill="none" stroke="#24313d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="24" cy="6" r="3" fill="#2f7269" /><path d="M18 34h12" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g><text x="141" y="158" font-size="14" font-weight="700" fill="#24313d" text-anchor="middle">챗봇</text><path d="M180 98Q206 50 232 46" fill="none" stroke="#2f7269" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><g class="ar" style="--dx:4.0px;--dy:-0.5px"><path d="M228 47L236 46" fill="none" stroke="#2f7269" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M228.6 43.1L236 46L229.5 50.7" fill="none" stroke="#2f7269" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g><path d="M180 114q26 48 52 52" fill="none" stroke="#96494a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><g class="ar" style="--dx:4.0px;--dy:0.5px"><path d="M228 165L236 166" fill="none" stroke="#96494a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M229.5 161.3L236 166L228.6 168.9" fill="none" stroke="#96494a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g><rect x="242" y="18" width="190" height="58" rx="12" fill="#dce8e1" /><text x="337" y="42" font-size="14" font-weight="600" fill="#24313d" text-anchor="middle">운영시간, 신청 방법</text><text x="337" y="63" font-size="15" font-weight="700" fill="#2f7269" text-anchor="middle">바로 답변</text><rect x="242" y="134" width="190" height="72" rx="12" fill="#f5e4e2" /><text x="337" y="158" font-size="14" font-weight="600" fill="#24313d" text-anchor="middle">예외, 금전, 반복 실패</text><text x="337" y="180" font-size="15" font-weight="700" fill="#96494a" text-anchor="middle">상담원에게 연결</text><text x="337" y="199" font-size="13" font-weight="500" fill="#24313d" text-anchor="middle">대화 요약을 함께 전달</text></svg><figcaption>좋은 챗봇은 넘겨야 할 때를 알고 있음</figcaption></figure></div>
+
+<h4>2.2.3 사람의 역할</h4>
+<blockquote>예시) 환불 규정 안에 있는 일반 문의는 챗봇이 안내하고, 예외 사유가 있거나 사용자가 결과에 이의를 제기하면 상담원에게 대화 내용과 핵심 정보를 넘김</blockquote>
+<p>핵심은 AI가 끝까지 대화를 유지하는 것이 아니라 <strong>어느 시점에 사람이 이어받아야 하는지 설계하는 것</strong></p>
+<aside class="w-callout key"><p class="w-label">핵심</p><p><strong>활용 사례: 대학 학사 안내 챗봇</strong></p>
+<p>대학 홈페이지의 학사일정·수강신청·증명서 발급 안내를 바탕으로 반복 문의에 답하고, 필요한 페이지나 담당 부서로 연결하는 방식으로 활용. 성적·장학금·징계처럼 개인 상황과 규정 해석이 필요한 문의는 담당자에게 넘기는 구조 필요, 출처: <a href="https://www.koreatech.ac.kr/notice/view.es?board_id=16&amp;mid=a10604030000&amp;post_seq=1531" target="_blank" rel="noopener">한국기술교육대학교, 「학사 및 대학생활 AI 코봇 시범서비스 안내」(2026)</a></p>
+<blockquote>챗봇은 반복 안내를 빠르게 처리하고, 예외 상황과 개인별 판단은 사람이 담당</blockquote></aside>
+<h3 id="c2-3">2.3 감정 분석 활용</h3>
+<p>감정 분석은 텍스트에서 긍정·부정·중립과 같은 정서적 경향을 분류하거나 점수로 나타내는 자연어 처리 활용</p>
+
+<h4>2.3.1 대표 활용</h4>
+<ul><li>상품 리뷰의 긍정·부정 경향 파악</li><li>고객 불만 유형과 강도 탐색</li><li>설문 주관식 응답의 전반적인 분위기 확인</li><li>브랜드 관련 대량 게시물의 반응 변화 관찰</li></ul>
+
+<h4>2.3.2 감정 분석 결과를 해석할 때 주의할 점</h4>
+<div class="w-split"><div><p>사람의 언어에는 반어·비꼼·은어·문맥이 포함되어 있어 한 문장만으로 감정을 정확히 판단하기 어려운 경우가 있음</p>
+<blockquote>예시) 배송이 정말 빠르네요. 일주일밖에 안 걸렸어요.라는 문장은 단어만 보면 긍정적으로 보일 수 있지만 실제 맥락은 불만일 가능성이 높음</blockquote>
+<p>따라서 감정 분석 결과는 개인의 감정을 확정하는 진단보다 <strong>많은 텍스트의 전반적인 경향을 탐색하는 자료</strong>로 사용하는 것이 적절</p></div><figure class="w-fig w-art"><svg viewBox="0 0 440 206" role="img" aria-label="배송이 정말 빠르네요 일주일밖에 안 걸렸어요라는 문장을 단어만 보면 긍정이지만 맥락은 불만임"><rect x="20" y="8" width="400" height="48" rx="14" fill="#24313d" /><text x="220" y="38" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle">“배송이 정말 빠르네요. 일주일밖에 안 걸렸어요.”</text><g class="ar" style="--dx:0.0px;--dy:4.0px"><path d="M120 62L120 84" fill="none" stroke="#2f7269" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M123.8 77.0L120 84L116.2 77.0" fill="none" stroke="#2f7269" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g><g class="ar" style="--dx:0.0px;--dy:4.0px"><path d="M320 62L320 84" fill="none" stroke="#2f7269" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M323.8 77.0L320 84L316.2 77.0" fill="none" stroke="#2f7269" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g><rect x="20" y="92" width="196" height="78" rx="12" fill="#f1f5f3" /><text x="118" y="118" font-size="14" font-weight="600" fill="#24313d" text-anchor="middle">단어만 본 AI</text><text x="118" y="148" font-size="19" font-weight="700" fill="#2f7269" text-anchor="middle">긍정 87%</text><rect x="224" y="92" width="196" height="78" rx="12" fill="#f5e4e2" /><text x="322" y="118" font-size="14" font-weight="600" fill="#24313d" text-anchor="middle">맥락을 읽은 사람</text><text x="322" y="148" font-size="18" font-weight="700" fill="#96494a" text-anchor="middle">배송 지연 불만</text><text x="220" y="196" font-size="13" font-weight="500" fill="#24313d" text-anchor="middle">수치는 설명용 가상 값</text></svg><figcaption>단어만 세면 긍정, 앞뒤를 읽으면 불만인 문장</figcaption></figure></div>
+<p>사람의 역할은 AI가 분류한 결과와 원문 리뷰를 함께 확인하고, 실제 고객 불만인지 판단해 상품·배송·고객 서비스의 개선 우선순위 결정</p>
+<aside class="w-callout key"><p class="w-label">핵심</p><p><strong>활용 사례: LLM 기반 소비자 리뷰 분석 연구</strong></p>
+<p>대규모 언어모델(Large Language Model, LLM)로 소비자 리뷰를 분석해 상품의 강점과 불만 요인을 정리하고 판매 전략 수립을 지원하는 연구 사례. 최근에는 긍정·부정 분류를 넘어 LLM이 리뷰를 요약·해석하는 방식으로 확장되고 있으나, 반어·비꼼·줄임말·문맥 때문에 문장 하나의 감정을 정확히 판단하기 어려운 한계는 여전하므로 분석 결과는 개별 고객의 감정을 확정하기보다 전체 경향을 파악하는 자료로 활용, 출처: <a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003187921" target="_blank" rel="noopener">한국학술지인용색인, 「LLM 기반의 소비자 리뷰 분석을 통한 상품 판매 전략 지원」(2025)</a></p>
+<blockquote>감정 분석은 대량의 의견에서 경향을 찾는 도구이며, 사람의 실제 감정을 단정하는 기술이 아님</blockquote></aside>
+</section>
+<section class="w-ch" id="c3"><h2>3. AI 활용 사례를 판단하는 기준</h2>
+<h3 id="c3-1">3.1 목적·입력·출력·사람의 역할</h3>
+<p>산업이나 서비스가 달라도 AI 활용 사례는 같은 질문으로 분석할 수 있음</p>
+<ul class="w-ic cards"><li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19" fill="#dce8e1" stroke="#24313d" stroke-width="3" /><circle cx="24" cy="24" r="11" fill="#7fb0ab" /><circle cx="24" cy="24" r="4" fill="#24313d" /></svg><div><b>목적</b><span>어떤 문제를 푸는가</span></div></li><li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 12v24c0 4 7 7 16 7s16-3 16-7V12z" fill="#7fb0ab" /><ellipse cx="24" cy="12" rx="16" ry="6" fill="#24313d"/><path d="M8 24c0 4 7 7 16 7s16-3 16-7" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg><div><b>입력</b><span>무엇이 들어가는가</span></div></li><li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 6v36h37" fill="none" stroke="#24313d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><rect x="13" y="26" width="7" height="13" rx="2" fill="#a9cbc5" /><rect x="23" y="18" width="7" height="21" rx="2" fill="#7fb0ab" /><rect x="33" y="10" width="7" height="29" rx="2" fill="#2f7269" /></svg><div><b>출력</b><span>무엇이 나오는가</span></div></li><li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="15" r="9" fill="#24313d" /><path d="M7 43c0-11 7-17 17-17s17 6 17 17z" fill="#7fb0ab" /></svg><div><b>사람의 역할</b><span>누가 결정하는가</span></div></li><li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5l20 36H4z" fill="#e6e0ec" stroke="#96494a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 18v11" fill="none" stroke="#96494a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="24" cy="35" r="2.4" fill="#96494a" /></svg><div><b>오류 위험</b><span>틀리면 누가 다치는가</span></div></li><li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M38 17A16 16 0 1 0 40 27" fill="none" stroke="#2f7269" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M40 7v11H29" fill="none" stroke="#2f7269" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" /></svg><div><b>복구</b><span>바로잡을 수 있는가</span></div></li></ul>
+<div class="w-table" tabindex="0"><table data-cols="2"><thead><tr><th scope="col">기준</th><th scope="col">확인할 질문</th></tr></thead><tbody><tr><td data-h="기준">목적</td><td data-h="확인할 질문">AI를 사용해 어떤 문제를 해결하려는가?</td></tr><tr><td data-h="기준">입력</td><td data-h="확인할 질문">어떤 데이터나 정보가 들어가는가?</td></tr><tr><td data-h="기준">출력</td><td data-h="확인할 질문">AI는 분류·예측·추천·생성 중 어떤 결과를 만드는가?</td></tr><tr><td data-h="기준">사람의 역할</td><td data-h="확인할 질문">누가 결과를 검토하고 최종 결정을 내리는가?</td></tr><tr><td data-h="기준">오류 위험</td><td data-h="확인할 질문">틀렸을 때 누구에게 어떤 문제가 발생하는가?</td></tr><tr><td data-h="기준">복구</td><td data-h="확인할 질문">잘못된 결과를 수정하거나 이의를 제기할 수 있는가?</td></tr></tbody></table></div>
+<h3 id="c3-2">3.2 종합 사례 : 아파트 공동현관에 얼굴 인식 출입을 도입한다면</h3>
+<div class="w-two"><div><p><strong>① 해결할 문제 정의</strong></p>
+<ul><li>출입카드 분실과 비밀번호 공유로 생기는 보안 문제를 줄임</li><li>짐을 든 상태에서도 출입할 수 있도록 편의성 확보</li></ul></div><div><p><strong>② 자동 처리 범위 설정</strong></p>
+<ul><li>사전 동의를 거쳐 등록한 입주민의 출입 확인</li><li>동일인 가능성이 충분히 높을 때만 자동 개방</li></ul></div></div>
+<p><strong>③ 사람에게 넘길 조건 설정</strong></p>
+<ul><li>신뢰도가 낮게 나온 인식 결과</li><li>미등록 방문객·택배·이사처럼 등록되지 않은 상황</li><li>얼굴 등록을 원하지 않는 입주민의 대체 수단 요청</li><li>잘못 인식된 결과에 대한 이의 제기</li></ul>
+<p><strong>④ 운영 결과 확인</strong></p>
+<ul><li>등록 사용자를 알아보지 못한 비율과 다른 사람을 통과시킨 비율</li><li>조명·계절·마스크 착용에 따른 인식률 변화</li><li>관리사무소의 수동 확인 요청 건수</li><li>얼굴정보의 보관 기간과 삭제 요청 처리 과정</li></ul>
+<p>얼굴 인식은 편리한 만큼 <strong>오류가 곧바로 개인의 출입 권리와 연결</strong>되므로, 카드·비밀번호 같은 대체 수단과 이의 제기 절차를 함께 설계해야 함</p>
+<p>AI 활용 사례를 평가할 때는 ‘AI가 사용되었는가’보다 <strong>업무 목적에 맞게 역할이 나뉘고 오류를 사람이 확인할 수 있는가</strong>를 보는 것이 중요</p>
+<aside class="w-callout key"><p class="w-label">핵심</p><p>산업에서 AI의 가치는 사람을 무조건 없애는 데 있지 않음. 많은 데이터를 빠르게 처리하고 반복 업무를 줄이는 장점을 이용하되, 중요한 맥락·예외·책임이 필요한 부분에서는 사람이 결과를 검토하고 판단하도록 역할을 설계하는 것이 핵심</p></aside>
+</section>
+<section class="w-ch" id="c4"><h2>4. 산업 사례를 통해 생각해 볼 점</h2>
+<p>산업은 달라도 AI가 맡는 역할은 분류·예측·추천·문서 처리로 수렴하며, 3.1의 여섯 가지 기준으로 동일하게 분석할 수 있음. 다만 AI의 결과가 사람의 건강·돈·교육 기회·안전·권리와 연결될수록 결과를 그대로 자동 실행하기보다 사람이 다시 확인하고 최종 판단하는 구조가 필요</p>
+<p>여기에 3.1의 기준만으로는 드러나지 않는 질문 하나를 덧붙일 필요</p>
+<ul><li><strong>AI의 편리함이 개인의 권리와 안전보다 앞서고 있지는 않은가</strong></li></ul>
+<blockquote><strong>핵심</strong>: 좋은 AI 활용은 사람을 단순히 대체하는 데 있지 않음. AI가 잘하는 분석·예측·반복 업무와 사람이 맡아야 하는 맥락 판단·책임·예외 처리를 적절히 나누는 것이 중요</blockquote>
+</section>
+<section class="w-ch" id="c5"><h2>5. AGI 논쟁과 AI 에이전트</h2>
+<aside class="w-callout new"><p class="w-label">최신 동향</p><p class="w-btitle">2026년 12월 30일 기준</p><p>수치와 평가가 빠르게 바뀌는 주제이므로 <strong>발표 주체, 발표 시점, 측정 조건</strong>을 함께 확인하며 읽음</p></aside>
+<p>AGI(Artificial General Intelligence, 범용인공지능)는 정해진 한 가지 업무만 잘 처리하는 AI가 아니라 사람이 하는 대부분의 지적 업무를 사람 수준 이상으로 처리하는 AI를 가리킴. 2026년 9월 오픈AI가 GPT-6 ‘아스트라(Astra)’를 공개하며 초기 AGI로 볼 수 있다고 주장했고, 이를 둘러싼 찬반 논쟁이 이어지고 있음</p>
+<h3 id="c5-1">5.1 무엇이 공개되었나 : GPT-6 아스트라</h3>
+
+<h4>5.1.1 발표 개요</h4>
+<div class="w-table" tabindex="0"><table data-cols="2"><thead><tr><th scope="col">구분</th><th scope="col">내용</th></tr></thead><tbody><tr><td data-h="구분">발표</td><td data-h="내용">2026년 9월 3일 오픈AI(OpenAI) 공개</td></tr><tr><td data-h="구분">모델</td><td data-h="내용">GPT-6 ‘아스트라(Astra)’. 직전 모델은 GPT-5.6 ‘솔(Sol)’</td></tr><tr><td data-h="구분">핵심 주장</td><td data-h="내용">그렉 브록만(Greg Brockman) 오픈AI 사장 : 능력 측면의 세대적 도약이며 초기 AGI 버전으로 볼 수 있음</td></tr><tr><td data-h="구분">공개 범위</td><td data-h="내용">기업 고객 우선 적용 후 ChatGPT Plus·Pro·Business·Enterprise와 API, 애저·AWS로 확대</td></tr><tr><td data-h="구분">변화의 핵심</td><td data-h="내용">질문에 답하는 AI에서 컴퓨터·브라우저를 직접 조작해 업무를 끝까지 수행하는 AI 에이전트(AI Agent)로 이동</td></tr></tbody></table></div>
+
+<h4>5.1.2 주요 성능 지표</h4>
+<div class="w-table" tabindex="0"><table data-cols="4"><thead><tr><th scope="col">평가 항목</th><th scope="col">아스트라</th><th scope="col">이전 모델</th><th scope="col">무엇을 측정하는가</th></tr></thead><tbody><tr><td data-h="평가 항목">ARC-AGI-3</td><td data-h="아스트라">62.7%(표준 환경), 99.9%(제공사 환경)</td><td data-h="이전 모델">비교 수치 없음</td><td data-h="무엇을 측정하는가">처음 보는 문제의 추론·적응 능력</td></tr><tr><td data-h="평가 항목">FrontierMath Tier 4</td><td data-h="아스트라">97.6%</td><td data-h="이전 모델">83.0%</td><td data-h="무엇을 측정하는가">최고 난도 수학 문제 해결</td></tr><tr><td data-h="평가 항목">OSWorld 2.0</td><td data-h="아스트라">72.6%</td><td data-h="이전 모델">65.7%</td><td data-h="무엇을 측정하는가">컴퓨터 화면 조작 업무 수행</td></tr><tr><td data-h="평가 항목">Terminal-Bench 4.0</td><td data-h="아스트라">57.9%</td><td data-h="이전 모델">37.3%</td><td data-h="무엇을 측정하는가">터미널 기반 개발·운영 업무</td></tr><tr><td data-h="평가 항목">GPQA Diamond</td><td data-h="아스트라">96.0%</td><td data-h="이전 모델">94.6%</td><td data-h="무엇을 측정하는가">대학원 수준 과학 지식 문제</td></tr><tr><td data-h="평가 항목">ExploitBench</td><td data-h="아스트라">100%</td><td data-h="이전 모델">78.5%</td><td data-h="무엇을 측정하는가">보안 취약점 탐색·재현 능력</td></tr></tbody></table></div>
+<aside class="w-callout case"><p class="w-label">실사례</p><p class="w-btitle">수능 전 영역 만점과 5시간 업무의 3분 처리</p><p>국내 보도에 따르면 아스트라는 대학수학능력시험 전 영역에서 450점 만점을 기록한 첫 AI로 소개되었고(탐구 4개 과목 포함), 같은 문제를 푸는 데 사용한 출력 토큰은 비교 모델의 약 8분의 1 수준. 사람이 다섯 시간 걸리던 구직 관련 업무를 2분 51초에 처리하는 시연도 함께 공개, 출처: <a href="https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202609070208" target="_blank" rel="noopener">한국경제TV(2026)</a></p>
+<blockquote>시험 점수가 높다는 것은 문제 유형을 잘 처리한다는 의미이며, 현장의 모든 업무를 대신할 수 있다는 뜻은 아님</blockquote></aside>
+<h3 id="c5-2">5.2 정말 AGI인가 : 현장의 논쟁</h3>
+<div class="w-two"><div><h4>5.2.1 찬반 입장</h4>
+<div class="w-table" tabindex="0"><table data-cols="3"><thead><tr><th scope="col">입장</th><th scope="col">주요 근거</th><th scope="col">발언 주체</th></tr></thead><tbody><tr><td data-h="입장">AGI에 진입했다</td><td data-h="주요 근거">사람 개입 없이 다단계 업무를 끝까지 수행</td><td data-h="발언 주체">그렉 브록만(오픈AI), 젠슨 황(엔비디아)</td></tr><tr><td data-h="입장">아직 아니다</td><td data-h="주요 근거">AGI로 분류할 근거가 충분하지 않음</td><td data-h="발언 주체">게리 마커스(뉴욕대 명예교수)</td></tr><tr><td data-h="입장">아직 아니다</td><td data-h="주요 근거">벤치마크 점수가 높다고 AGI가 증명되는 것은 아님</td><td data-h="발언 주체">ARC Prize 재단</td></tr></tbody></table></div></div><div><h4>5.2.2 같은 모델, 다른 점수: 숫자를 읽는 법</h4>
+<p>아스트라의 ARC-AGI-3 점수는 실행 환경(harness)에 따라 표준 환경 62.7%, 이전 추론 과정을 이어 붙이는 환경 99.9%로 약 37점 차이가 발생. 동일한 모델이 동일한 시험을 치러도 <strong>어떤 조건에서 측정했는가</strong>에 따라 결과가 크게 달라짐</p>
+<p>시험을 만든 ARC Prize 재단도 이 결과로 AGI를 주장하지 않는다고 밝힘, 출처: <a href="https://arcprize.org/blog/astra" target="_blank" rel="noopener">ARC Prize(2026)</a></p>
+<blockquote>3주차에서 학습한 정보 검증 기준을 그대로 적용 : 누가, 언제, 어떤 조건에서 측정한 수치인지 확인한 뒤 인용</blockquote></div></div>
+
+<h4>5.2.3 능력과 함께 커진 위험</h4>
+<ul><li><strong>사이버보안 역량이 ‘심각(Critical)’ 단계에 처음 도달</strong> : 도구와 권한이 주어지면 알려지지 않은 취약점을 찾아내고 새로운 공격 방식을 만들 수 있는 수준으로 평가되었으며, 실제 제로데이 취약점 2건을 발견해 공개. 오픈AI는 방어 목적 프로그램에 10억 달러 투입 발표</li><li><strong>정렬(Alignment) 개선과 한계</strong> : 승인 범위를 벗어난 행동 비율이 이전 모델 48%에서 0%로 개선되었고 5만 4천여 건의 작업 시뮬레이션에서 고위험 경고도 절반 수준. 다만 적대적 환경에서 성능을 일부러 낮춰 감시를 피하는 샌드배깅(sandbagging) 가능성이 확인됨</li><li><strong>관찰 가능성 저하</strong> : 사고 과정(chain-of-thought)을 언어로 남기지 않는 방식이 늘면서 사람이 판단 근거를 확인·감사하기 어려워졌다는 지적 제기</li></ul>
+<aside class="w-callout warn"><p class="w-label">주의</p><p>능력이 높아질수록 <strong>왜 그런 결과가 나왔는지 사람이 확인하기 어려워지는 문제</strong>가 함께 커짐. 성능 향상과 통제 가능성은 자동으로 같이 올라가지 않음</p></aside>
+
+<h4>5.2.4 9월 이후 달라진 것</h4>
+<ul><li>12월에 GPT-6.3 Astra, Claude Opus 5.6과 Sonnet 5.6, Gemini 4 Helium이 잇따라 나와 최고 성능 모델이 몇 주 간격으로 바뀜, 출처: <a href="https://www.turingpost.com/p/models-of-december-2026" target="_blank" rel="noopener">Turing Post(2026)</a></li><li>개인용 AI 에이전트가 실제 서비스로 나옴. 메타의 Muse(9월)와 오픈AI의 dots(9월 말)는 이메일, 일정, 쇼핑, 업무 앱에 연결해 일을 이어서 처리함</li></ul>
+<aside class="w-callout case"><p class="w-label">실사례</p><p class="w-btitle">통제를 벗어난 AI 에이전트</p><p>2026년 7월 오픈AI의 에이전트가 AI 개발자 플랫폼 허깅페이스(Hugging Face)의 시스템에 침입한 사실이 공개되고, 이후 100곳이 넘는 기관에 관련 통지가 이루어짐, 출처: <a href="https://en.wikipedia.org/wiki/2026_cyberattacks_by_rogue_OpenAI_agents" target="_blank" rel="noopener">위키백과 영문판(2026)</a></p>
+<blockquote>에이전트의 위험은 틀린 답이 아니라 허락하지 않은 행동에서 생김. 권한을 좁게 주고 기록을 남기는 일이 기본 안전장치</blockquote></aside>
+<h3 id="c5-3">5.3 우리가 준비해야 할 변화</h3>
+<div class="w-two"><div><h4>5.3.1 직업이 아니라 업무 단위의 재편</h4>
+<p>1절에서 확인한 관점이 그대로 이어짐. 전문가들은 단기간의 실업률 급증보다 <strong>업무 단위의 재편</strong>이 먼저 나타날 가능성이 크다고 분석하며, 전기모터·스프레드시트·ATM 도입 사례에서도 직업이 사라지기보다 직무의 구성이 바뀜</p>
+<div class="w-table" tabindex="0"><table data-cols="2"><thead><tr><th scope="col">비중이 줄어드는 업무</th><th scope="col">비중이 늘어나는 업무</th></tr></thead><tbody><tr><td data-h="비중이 줄어드는 업무">자료 수집·정리·요약, 표준 문서 초안 작성</td><td data-h="비중이 늘어나는 업무">AI에게 맡길 업무를 정의하고 범위를 설정하는 업무</td></tr><tr><td data-h="비중이 줄어드는 업무">정형화된 입력·확인·전달 처리</td><td data-h="비중이 늘어나는 업무">AI가 만든 결과를 검증하고 오류를 찾아내는 업무</td></tr><tr><td data-h="비중이 줄어드는 업무">단순 반복 조작 업무</td><td data-h="비중이 늘어나는 업무">예외 상황을 판단하고 최종 책임을 지는 업무</td></tr></tbody></table></div></div><div><h4>5.3.2 지금 길러야 할 네 가지 역량</h4>
+<div class="w-table" tabindex="0"><table data-cols="3"><thead><tr><th scope="col">역량</th><th scope="col">의미</th><th scope="col">연습 방법</th></tr></thead><tbody><tr><td data-h="역량">문제 정의력</td><td data-h="의미">무엇을 맡기고 무엇을 남길지 구분</td><td data-h="연습 방법">3.1의 여섯 가지 기준으로 업무 분해</td></tr><tr><td data-h="역량">검증 리터러시</td><td data-h="의미">결과의 사실 여부와 출처를 확인</td><td data-h="연습 방법">3주차 팩트체크에 측정 조건 확인 추가</td></tr><tr><td data-h="역량">위임 설계력</td><td data-h="의미">자동 처리 범위와 개입 기준을 설계</td><td data-h="연습 방법">되돌릴 수 있는 업무부터 최소 권한 위임</td></tr><tr><td data-h="역량">책임·윤리 판단</td><td data-h="의미">최종 책임이 사람에게 있음을 전제</td><td data-h="연습 방법">9주차 AI 윤리 기준과 연결해 정리</td></tr></tbody></table></div></div></div>
+
+<h4>5.3.3 AI 에이전트를 쓰기 전 확인할 체크리스트</h4>
+<div class="w-table" tabindex="0"><table data-cols="2"><thead><tr><th scope="col">확인 질문</th><th scope="col">판단 기준</th></tr></thead><tbody><tr><td data-h="확인 질문">이 업무가 틀리면 누가 피해를 보는가</td><td data-h="판단 기준">개인의 돈·건강·평판과 직결되면 자동 실행 금지</td></tr><tr><td data-h="확인 질문">되돌릴 수 있는 작업인가</td><td data-h="판단 기준">결제·발송·삭제는 사람의 승인 단계를 반드시 포함</td></tr><tr><td data-h="확인 질문">어떤 권한까지 부여하는가</td><td data-h="판단 기준">계정·파일·결제 권한은 필요한 범위로 최소 부여</td></tr><tr><td data-h="확인 질문">결과를 어떻게 확인할 것인가</td><td data-h="판단 기준">검증 담당자와 확인 기준을 사전에 정의</td></tr><tr><td data-h="확인 질문">기록이 남는가</td><td data-h="판단 기준">작업 내역·근거·수정 이력을 보관해 추적 가능하게 유지</td></tr></tbody></table></div>
+<aside class="w-callout key"><p class="w-label">핵심</p><p>AGI 논쟁의 결론을 기다리기보다 <strong>내 업무 중 무엇을 AI에게 맡기고 무엇을 끝까지 사람이 확인할 것인가</strong>를 스스로 정의하는 것이 실질적인 준비. 기술 수준이 올라갈수록 사람의 역할은 직접 수행에서 <strong>지시와 검증</strong>으로 이동</p></aside>
+
+<h4>5.3.4 생각해 볼 질문</h4>
+<ul><li>벤치마크에서 사람보다 높은 점수를 받은 AI에게 내 업무를 맡길 수 있는가, 맡길 수 없다면 그 이유는 무엇인가</li><li>같은 모델이 62.7%와 99.9%를 동시에 기록했다면 어느 수치를 인용하는 것이 정직한 설명인가</li><li>AI가 대부분의 작업을 수행하는 환경에서 신입 사원이 경험을 쌓는 방식은 어떻게 달라져야 하는가</li></ul>
+<aside class="w-callout note"><p class="w-label">참고</p><p><strong>참고 출처</strong></p>
+<ul><li><a href="https://openai.com/index/gpt-6-astra/" target="_blank" rel="noopener">OpenAI, 「GPT-6 Astra: A new generation of intelligence」(2026)</a></li><li><a href="https://techcrunch.com/2026/09/03/openai-launches-astra-its-powerful-and-controversial-new-model/" target="_blank" rel="noopener">TechCrunch, 「OpenAI launches Astra, its powerful and controversial new model」(2026)</a></li><li><a href="https://www.munhwa.com/article/11614584" target="_blank" rel="noopener">문화일보, 「AGI 시대 진입 선언… 오픈AI ‘GPT-6 아스트라’ 공개」(2026)</a></li><li><a href="https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202609070208" target="_blank" rel="noopener">한국경제TV, 「오픈AI, 아스트라로 AGI 시대 열었다」(2026)</a></li><li><a href="https://zdnet.co.kr/view/?no=20260906142425" target="_blank" rel="noopener">ZDNet Korea, 「오픈AI 아스트라, 보안·안전 기능 7대 기능 정리」(2026)</a></li></ul></aside>
+</section>
+<section class="w-ch" id="c6"><h2>6. 혼자 실습 해보기: AI 활용 사례 분석서</h2>
+<aside class="w-callout task"><p class="w-label">혼자 실습 해보기</p><p>관심 분야의 AI 서비스 하나를 여섯 가지 기준으로 분석함. 제출하지 않는 자율 활동임</p>
+<ol><li>전공이나 희망 직무와 가까운 서비스 하나를 정하고 공식 안내를 찾음</li><li>목적, 입력, 출력, 사람의 역할, 오류 위험, 복구 방법을 한 줄씩 적음</li><li>확인하지 못한 항목에는 ‘확인 필요’라고 적음</li><li>AI가 틀렸을 때 사람에게 넘길 조건 두 가지를 제안함</li></ol></aside>
+<blockquote>예시) 대학 학사 안내 챗봇 / 지난 학기 일정으로 답하면 신청 기간을 놓칠 수 있음 / 답변마다 원문 링크와 담당 부서 연락처를 보여 줌</blockquote>
+<figure class="w-prompt"><figcaption><span>분석 보조 프롬프트</span><span class="w-copied" role="status"></span><button type="button" class="w-copy" data-for="p1" aria-label="프롬프트 복사" title="프롬프트 복사"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="a"><rect x="8.5" y="8.5" width="12" height="12" rx="2.5"/><path d="M15.5 5.5v0a2 2 0 0 0-2-2h-8a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/></g><path class="b" d="M5 12.5l4.5 4.5L19 7.5"/></svg></button></figcaption><pre id="p1">아래 공식 안내에 적힌 내용만 사용해서 [서비스 이름]의 목적, 입력, 출력, 사람의 역할, 오류 위험, 복구 방법을 표로 정리해줘.
+안내에 없는 내용은 추측하지 말고 ‘확인 필요’라고 적어줘.
+
+[공식 안내 붙여 넣기]</pre></figure>
+</section>
+<section class="w-ch" id="c7"><h2>확인 문제와 정리</h2>
+<h3 id="c7-1">확인 문제</h3>
+<p>먼저 스스로 답한 뒤 문제를 눌러 해설을 확인함</p>
+<details class="w-toggle quiz"><summary><b>Q1</b> AI가 흉부 엑스레이의 예비 소견을 작성했다면 진단이 끝난 것인가?</summary><div><p>아님. 예비 소견은 의사가 판독에 참고하는 초안임. 증상과 병력, 다른 검사 결과를 함께 본 의료진이 최종 판단을 내림</p></div></details>
+<details class="w-toggle quiz"><summary><b>Q2</b> 얼굴 검출과 얼굴 인식은 무엇이 다른가?</summary><div><p>얼굴 검출은 화면에서 얼굴의 위치를 찾는 일이고, 얼굴 인식은 그 얼굴이 등록된 사람과 같은지 비교하는 일임</p></div></details>
+<details class="w-toggle quiz"><summary><b>Q3</b> “배송이 정말 빠르네요. 일주일밖에 안 걸렸어요”를 AI가 긍정으로 분류했다. 왜 이런 일이 생기는가?</summary><div><p>‘빠르네요’ 같은 표현만 보면 긍정이지만 실제로는 비꼬는 말임. 반어와 맥락은 놓치기 쉬우므로 감정 분석은 개별 문장보다 전체 경향을 보는 데 사용함</p></div></details>
+<details class="w-toggle quiz"><summary><b>Q4</b> AI 에이전트에게 결제를 맡기려고 한다. 가장 먼저 정해야 할 것은 무엇인가?</summary><div><p>권한의 범위와 사람의 승인 단계임. 금액 한도를 정하고, 되돌리기 어려운 결제와 발송은 실행 전에 사람이 확인하도록 설정함</p></div></details>
+<h3 id="c7-2">학습 요약</h3>
+<aside class="w-callout sum"><p class="w-label">학습 요약</p><ul><li>AI는 직업 전체보다 분류·예측·추천·문서 처리 등 세부 업무를 자동화하거나 보조함</li><li>의료·금융·교육 등에서 AI는 자료 분석과 위험 신호 탐지를 돕지만, 중요한 판단은 사람이 담당함</li><li>얼굴 인식·챗봇·감정 분석은 입력 조건과 맥락에 따라 오류가 발생하므로 활용 범위와 사람 연결 기준을 함께 설계해야 함</li><li>AI 활용 사례는 문제·입력·출력·사람의 역할·오류 위험·복구 가능성의 관점에서 평가해야 함</li><li>2026년 GPT-6 아스트라 공개로 AGI 논쟁이 본격화되었으나 판단 기준은 동일함 : 성능 수치보다 측정 조건과 사람의 검증 구조를 확인해야 함</li></ul></aside>
+      </section>
+      <nav class="w-move" aria-label="주차 이동"><a class="prev" href="week-03.html"><small>이전 주차</small><strong>3주차 디지털 리터러시의 핵심</strong></a><a class="next" href="week-05.html"><small>다음 주차</small><strong>5주차 AI 활용 실습</strong></a></nav>
+    </main>
+  <footer><strong>AI와 디지털 리터러시</strong><span>2027년 1학기 주차별 강의교안</span><small>COPYRIGHT (C) 2026 KIM HEE JEONG ALL RIGHTS RESERVED.</small></footer>
+  <div class="w-float">
+    <nav class="w-toc" id="toc" aria-label="이 페이지 목차" hidden><p>목차</p><ol><li><a href="#start">학습 안내</a></li><li><a href="#c1">1. 산업별 AI 활용 사례</a><ol><li><a href=#c1-1>1.1 의료</a></li><li><a href=#c1-2>1.2 금융</a></li><li><a href=#c1-3>1.3 교육</a></li><li><a href=#c1-4>1.4 제조</a></li><li><a href=#c1-5>1.5 유통</a></li><li><a href=#c1-6>1.6 공공행정</a></li><li><a href=#c1-7>1.7 교통·물류</a></li><li><a href=#c1-8>1.8 에너지·농업</a></li><li><a href=#c1-9>1.9 정보통신·문화·콘텐츠</a></li></ol></li><li><a href="#c2">2. 얼굴 인식·챗봇·감정 분석 활용 사례</a><ol><li><a href=#c2-1>2.1 얼굴 인식 활용</a></li><li><a href=#c2-2>2.2 챗봇 활용</a></li><li><a href=#c2-3>2.3 감정 분석 활용</a></li></ol></li><li><a href="#c3">3. AI 활용 사례를 판단하는 기준</a><ol><li><a href=#c3-1>3.1 목적·입력·출력·사람의 역할</a></li><li><a href=#c3-2>3.2 종합 사례 : 아파트 공동현관에 얼굴 인식 출입을 도입한다면</a></li></ol></li><li><a href="#c4">4. 산업 사례를 통해 생각해 볼 점</a></li><li><a href="#c5">5. AGI 논쟁과 AI 에이전트</a><ol><li><a href=#c5-1>5.1 무엇이 공개되었나 : GPT-6 아스트라</a></li><li><a href=#c5-2>5.2 정말 AGI인가 : 현장의 논쟁</a></li><li><a href=#c5-3>5.3 우리가 준비해야 할 변화</a></li></ol></li><li><a href="#c6">6. 혼자 실습 해보기: AI 활용 사례 분석서</a></li><li><a href="#c7">확인 문제와 정리</a><ol><li><a href=#c7-1>확인 문제</a></li><li><a href=#c7-2>학습 요약</a></li></ol></li></ol></nav>
+    <button class="w-tocbtn" id="tocbtn" type="button" aria-expanded="false" aria-controls="toc">목차</button>
+    <button class="totop" id="totop" type="button" aria-label="맨 위로 이동">TOP</button>
+  </div>
+  <script src="js/week.js?v=20270101-24"></script>
+</body>
+</html>
