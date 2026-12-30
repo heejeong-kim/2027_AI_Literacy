@@ -1,10 +1,10 @@
 /* 2027년 1학기 메인 화면 */
 /* --hero: PC 히어로의 가로÷세로 비율. 값을 키우면 낮아지고 줄이면 높아짐
-   --left, --right: 왼쪽 단과 오른쪽 단의 너비 비율(히어로, 교안, 수강 안내에 함께 적용됨)
-   --main: 대표색, --sub: 수강 안내 바탕, --foot: 푸터 바탕, --point: 어두운 바탕 위 강조 글자, --deep: 흰 바탕 위 강조 글자, --exam, --exam-deep: 시험 주차 바탕과 강조 글자, --ink: 글자와 어두운 바탕
+   --left, --right: 왼쪽 단과 오른쪽 단의 너비 비율(메인 히어로)
+   --main: 대표색, --sub: 옅은 바탕(메뉴, 교안), --foot: 푸터 바탕, --point: 어두운 바탕 위 강조 글자, --deep: 흰 바탕 위 강조 글자, --exam, --exam-deep: 시험 주차 바탕과 강조 글자, --ink: 글자와 어두운 바탕
    --wide: 메인과 교안에 함께 쓰는 최대 내용 폭. --pad: 화면 끝에서 내용까지의 여백, --out: 1600px를 넘는 화면의 바깥 여백, --in: 1600px 안쪽 여백
    --vw: 1600px에서 더 커지지 않는 화면 너비 단위 */
-:root{--hero:3.25;--left:28.9fr;--right:71.1fr;color-scheme:light;--main:#7fb0ab;--sub:#dce8e1;--foot:#e6e0ec;--point:#a5dccb;--deep:#2f7269;--exam:#f5e4e2;--exam-deep:#96494a;--ink:#24313d;--wide:1600px;--pad:max(16px,min(4vw,60px),calc((100vw - var(--wide))/2));--out:max(0px,calc((100vw - var(--wide))/2));--in:calc(var(--pad) - var(--out));--vw:min(1vw,16px)}
+:root{--hero:4.643;--left:28.9fr;--right:71.1fr;color-scheme:light;--main:#7fb0ab;--sub:#dce8e1;--foot:#e6e0ec;--point:#a5dccb;--deep:#2f7269;--exam:#f5e4e2;--exam-deep:#96494a;--ink:#24313d;--wide:1600px;--pad:max(16px,min(4vw,60px),calc((100vw - var(--wide))/2));--out:max(0px,calc((100vw - var(--wide))/2));--in:calc(var(--pad) - var(--out));--vw:min(1vw,16px)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
 body{display:flex;flex-direction:column;min-height:100vh;margin:0;background:#fff;color:var(--ink);font:17px/1.6 'IBM Plex Sans KR',-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
@@ -29,7 +29,7 @@ html{scroll-padding-top:64px}
 
 /* 첫 화면 */
 .hero{height:calc(var(--vw)*100/var(--hero));padding-inline:var(--out);display:grid;grid-template-columns:minmax(0,var(--left)) minmax(0,var(--right));background:var(--main)}
-.intro{display:flex;flex-direction:column;align-items:flex-start;padding:calc(var(--vw)*2.2) calc(var(--vw)*2) calc(var(--vw)*2.2) var(--in);font-size:max(13px,min(17px,calc(var(--vw)*1.08)),calc(var(--vw)*.98))}
+.intro{display:flex;flex-direction:column;align-items:flex-start;padding:calc(var(--vw)*1.5) calc(var(--vw)*2) calc(var(--vw)*1.5) var(--in);font-size:max(13px,min(17px,calc(var(--vw)*1.08)),calc(var(--vw)*.98))}
 .term{font-weight:700;font-size:1.12em}
 h1{margin:auto 0 .18em;padding-top:.1em;font-size:calc(var(--vw)*2.75);line-height:1.14;font-weight:700;letter-spacing:-.055em}
 .desc{max-width:34em;line-height:1.55;font-weight:600}
@@ -44,15 +44,6 @@ h1{margin:auto 0 .18em;padding-top:.1em;font-size:calc(var(--vw)*2.75);line-heig
 .board div{animation:tile .55s cubic-bezier(.2,.9,.3,1.15) backwards;animation-delay:calc(var(--n)*45ms)}
 @keyframes rise{from{opacity:0;transform:translateY(24px)}}
 @keyframes tile{from{opacity:0;transform:scale(.7)}}
-
-/* 수강 안내 */
-.notice{display:grid;grid-template-columns:minmax(0,var(--left)) minmax(0,var(--right));background:var(--sub);padding-inline:var(--out);padding-block:clamp(30px,calc(var(--vw)*3.6),52px)}
-.notice h2{padding:0 calc(var(--vw)*2) 0 var(--in);font-size:clamp(26px,calc(var(--vw)*2.1),36px);line-height:1.2;font-weight:700;letter-spacing:-.04em}
-.notice ul{display:grid;grid-template-columns:1fr 1fr;gap:20px 36px;padding-right:var(--in)}
-.notice li{padding-top:12px;border-top:2px solid var(--ink);font-weight:600}
-/* 꼭 지켜야 할 안내 두 줄은 진한 바탕과 큰 글씨로 강조함 */
-.notice li.strong{padding:clamp(18px,calc(var(--vw)*1.8),28px);border:0;background:var(--ink);color:#fff;font-size:clamp(21px,calc(var(--vw)*1.55),28px);line-height:1.45;font-weight:700;letter-spacing:-.025em}
-.notice li.strong strong{color:var(--point)}
 
 /* 주차별 커리큘럼: OT~15주차 카드 16장(PC 4열 x 4행). 주차와 주제만 굵게 함 */
 .lesson{flex:1 0 auto;padding:clamp(30px,calc(var(--vw)*3.6),56px) var(--pad) clamp(40px,calc(var(--vw)*4.5),72px);background:#fff}
@@ -87,15 +78,13 @@ footer{display:flex;flex-wrap:wrap;gap:0 18px;padding:12px var(--pad);background
 .totop.on{opacity:1;visibility:visible}.totop:hover{background:var(--ink);color:#fff}
 
 @media(max-width:1000px){
-  .hero,.notice{grid-template-columns:minmax(0,1fr)}
-  .hero{height:auto}.intro{padding:20px var(--pad) 22px;font-size:17px}.board img{position:static;height:auto;aspect-ratio:1.91}h1{font-size:clamp(33px,10.4vw,80px)}
-  .notice{gap:20px}.notice ul{padding-left:var(--pad)}
+  .hero{grid-template-columns:minmax(0,1fr)}
+  .hero{height:auto}.intro{padding:20px var(--pad) 22px;font-size:17px}.board{grid-template:repeat(2,auto)/repeat(8,minmax(0,1fr))}.board img{position:static;height:auto;aspect-ratio:1}h1{font-size:clamp(33px,10.4vw,80px)}
   #weeks{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:560px){
-  .notice ul{grid-template-columns:minmax(0,1fr);gap:14px}
   #weeks{grid-template-columns:minmax(0,1fr)}.sum{min-height:0}
-  .board img{aspect-ratio:1.43}
+  .board img{aspect-ratio:.9}
   .totop{right:16px;bottom:84px}
   footer small{width:100%;margin-left:0;font-size:12px}
 }
